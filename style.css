@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 20px 30px;
+  width: 320px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.buttons {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.buttons button {
+  background: #3f3da7;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  background: #2c2a7a;
+}
+
+.hasil-box {
+  border: 2px solid #ccc;
+  padding: 15px;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.hasil-box p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#hasil {
+  font-size: 28px;
+  margin-top: 10px;
+}
